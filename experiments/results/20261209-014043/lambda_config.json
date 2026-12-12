@@ -1,0 +1,10 @@
+{
+  "MemorySize": 3008,
+  "Timeout": 300,
+  "CodeSha256": "cf14f71e250577efc7a0f10207738880a8f98289da6c65196297dc9845bc56d5",
+  "Architectures": [
+    "x86_64"
+  ],
+  "PackageType": "Image",
+  "LastModified": "2026-12-09T01:39:11.000+0000"
+}

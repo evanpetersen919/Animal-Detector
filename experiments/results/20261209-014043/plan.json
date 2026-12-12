@@ -1,0 +1,85 @@
+{
+  "arms": [
+    2,
+    4,
+    8
+  ],
+  "runs": 5,
+  "n": 100,
+  "order": [
+    [
+      8,
+      1
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      8,
+      5
+    ]
+  ],
+  "seed": 446,
+  "git": "2c12b77",
+  "args": {
+    "arms": "2,4,8",
+    "runs": 5,
+    "n": 100,
+    "testset": "F:\\vscode\\PoachingCC\\DroneMegaDetector\\experiments\\testset",
+    "upload_workers": 16,
+    "timeout": 1800,
+    "seed": 446,
+    "smoke": false,
+    "dry_run": false,
+    "out": "F:\\vscode\\PoachingCC\\DroneMegaDetector\\experiments\\results"
+  }
+}
